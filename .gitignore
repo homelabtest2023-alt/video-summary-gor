@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend-v2.*.log
+frontend-dev.*.log
+
+# Models & Large Binaries (Download separately)
+models/
+*.bin
+*.rai
+*.exe
+*.spec
+VideoSummaryGor.exe
+
+# Build & Dist
+build/
+dist/
+portable-dist/
+frontend/dist/
+frontend/src-tauri/target/
+frontend/node_modules/
+backend_server.spec
+
+# Data & Temp
+data/uploads/
+data/output/
+uploads/
+output/
+*.json
+*.csv
+xrt.run_summary
+
+# OS
+.DS_Store
+Thumbs.db

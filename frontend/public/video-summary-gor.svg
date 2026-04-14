@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Video Summary Gor">
+  <defs>
+    <linearGradient id="gorGradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2F6FED" />
+      <stop offset="1" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="52" height="52" rx="18" fill="#0F172A" />
+  <path d="M22 20h13c7.2 0 13 5.8 13 13S42.2 46 35 46H22V20Zm12.2 19c3.4 0 6-2.5 6-6s-2.6-6-6-6h-4.4v12h4.4Z" fill="url(#gorGradient)" />
+  <path d="M16 24l10 8-10 8V24Z" fill="#F8FAFC" fill-opacity=".92" />
+</svg>
